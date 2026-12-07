@@ -24,6 +24,22 @@ O primeiro acusa anexo citado sem estar no rol, pedido e artigo sem fato no quad
 
 A skill não serve à comunicação ao Comitê de Direitos Humanos da Organização das Nações Unidas, que tem regras próprias.
 
+## Sigilo dos autos
+
+Os três programas rodam só no computador de quem os usa: lêem e gravam arquivos da pasta indicada na linha de comando, não se conectam à internet e não enviam a ninguém o texto da petição, o quadro do caso nem os anexos. O que o assistente de inteligência artificial faz com os autos que recebe depende do serviço contratado e da configuração da conta, e não desta skill; quem trabalha com processo sob Segredo de Justiça confere essas condições antes de entregar os autos ao assistente.
+
+## Ensaio dos programas
+
+O ensaio `tests/teste_regressao.py` roda os três programas sobre um caso fictício, em trinta conferências: a petição coerente, que passa, e os defeitos que cada programa acusa. O autor roda o ensaio a cada alteração dos programas, e quem os instala pode repeti-lo:
+
+```
+python tests/teste_regressao.py peticao-cidh-cordioli/scripts
+```
+
+## Versões
+
+O arquivo `CHANGELOG.md` registra, por versão, a data, o que mudou na skill e nos programas e a data em que as fontes foram relidas.
+
 ## Como instalar
 
 No Claude Code, registra-se este repositório como catálogo de pacotes (*marketplace*, no vocabulário do programa) e instala-se o pacote da skill:

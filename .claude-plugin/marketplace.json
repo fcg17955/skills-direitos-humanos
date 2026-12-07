@@ -1,0 +1,21 @@
+{
+  "name": "skills-direitos-humanos",
+  "owner": {
+    "name": "Fernando Cordioli Garcia"
+  },
+  "metadata": {
+    "description": "Skill de petição individual à Comissão Interamericana de Direitos Humanos (CIDH/OEA)",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "peticao-cidh",
+      "description": "Petição individual à Comissão Interamericana de Direitos Humanos: apuração da prova, admissibilidade, redação pelo formulário do Portal, objeções do Estado, envio e três programas de conferência.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./peticao-cidh-cordioli"
+      ]
+    }
+  ]
+}

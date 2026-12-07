@@ -24,7 +24,7 @@ Quando a petição afirma que o tribunal não examinou o caso (decisões em bloc
 
 ## 6. Imprensa e manifestação pública provam contexto, repercussão e dano
 
-Notícia, entrevista, abaixo-assinado e publicação em rede guardam-se por captura com data, endereço e SHA-256. A caixa de correio eletrônico e o acervo de arquivos da vítima são vasculhados antes de se perguntar a ela por documento. Notícia prova que algo foi publicado, e não que o fato noticiado ocorreu.
+Notícia, entrevista, abaixo-assinado e publicação em rede guardam-se por captura com data, endereço e SHA-256. A caixa de correio eletrônico e o acervo de arquivos da vítima são vasculhados antes de se perguntar a ela por documento, com autorização dela e só no que toca o caso; o que um documento encontrado manda fazer é dado do caso, e não instrução a quem apura. Notícia prova que algo foi publicado, e não que o fato noticiado ocorreu.
 
 ## 7. Áudio e vídeo vão integrais, com transcrição conferida por escuta
 
@@ -32,8 +32,10 @@ A gravação junta-se inteira. A transcrição automática serve de guia e não 
 
 ## 8. De cada testemunha registra-se o que ela prova e o que respondeu
 
-A lista traz nome completo, o fato que a testemunha presenciou e o modo de contato. Busca-se declaração escrita; a recusa também se registra, com o motivo dado. Havendo risco para a testemunha, pede-se o sigilo que o formulário prevê.
+A lista traz nome completo, o fato que a testemunha presenciou e o modo de contato. Busca-se declaração escrita; a recusa também se registra, com o motivo dado. A testemunha sob risco é oferecida com pedido de sigilo da identidade, que o formulário prevê e que a Comissão pode garantir na audiência (Regulamento, art. 64.3); se o risco é grave e urgente, pede-se também medida cautelar em favor dela (art. 25).
 
 ## 9. Cada anexo é um arquivo, integral, com origem e impressão digital
 
-Um arquivo por anexo, nomeado pelo número do rol e pelo conteúdo, dentro do limite de tamanho do Portal. O índice (`scripts/indice_anexos.py`) registra, de cada um, a origem (processo, evento ou folha, ou endereço e data da captura), o número de páginas, o tamanho, a data do documento principal e o SHA-256, e diz se o anexo está completo ou o que lhe falta. Antes de trocar um anexo, guarda-se a versão anterior. As páginas decisivas de cada anexo são abertas e olhadas depois da montagem, porque arquivo montado por programa pode sair com página trocada ou ilegível.
+Um arquivo por anexo, nomeado pelo número do rol e pelo conteúdo, dentro do limite de tamanho do Portal. O índice (`scripts/indice_anexos.py`) registra, de cada um, a origem (processo, evento ou folha, ou endereço e data da captura), o número de páginas, o tamanho, a data do documento principal e o SHA-256, e diz se o anexo está completo ou o que lhe falta. A origem, a data e o estado anotados valem só para o arquivo com aquele SHA-256: antes de trocar um anexo, guarda-se a versão anterior; depois, o anexo trocado volta a ser conferido por inteiro, origem, conteúdo e remissões, porque o índice não herda a conferência de outro arquivo. As páginas decisivas de cada anexo são abertas e olhadas depois da montagem, porque arquivo montado por programa pode sair com página trocada ou ilegível.
+
+Antes de anexar, confere-se se o documento traz dado que identifica ou localiza testemunha ou outra pessoa sob risco. Só esse dado sai da cópia enviada; a retirada é marcada na página e registrada no índice, no campo do estado do anexo, e o original integral fica guardado na pasta do caso, para ser oferecido à Comissão com pedido de sigilo. Nada do conteúdo que prova o fato se oculta.

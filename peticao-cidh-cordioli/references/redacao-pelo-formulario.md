@@ -12,7 +12,7 @@ O texto que o advogado lê não cita número de versão, histórico de trabalho 
 
 A descrição abaixo vem de uma leitura do formulário por dentro. O Portal muda; por isso o formulário lê-se de novo em cada petição (fase D), e a leitura nova prevalece.
 
-1. **Vítima e parte peticionária:** um perfil por vítima; se quem preenche entra como parte peticionária; outras partes peticionárias; pedido de reserva de identidade, com justificativa; petição ou medida cautelar anterior sobre os mesmos fatos.
+1. **Vítima e parte peticionária:** um perfil por vítima; se quem preenche entra como parte peticionária; outras partes peticionárias; pedido de reserva de identidade, com justificativa; petição ou medida cautelar anterior sobre os mesmos fatos. A reserva que o Regulamento prevê alcança a identidade de quem peticiona diante do Estado (art. 28.2); como a Comissão transmite ao Estado as partes pertinentes da petição (art. 30.2), a vítima é, em regra, conhecida do Estado. Antes de marcar a reserva, lê-se a explicação que o próprio Portal dá do alcance dela e explica-se esse alcance a quem peticiona; a proteção de dado de terceiro em risco dentro dos anexos é outra questão, tratada na fase A (`references/apuracao-da-prova.md`, §§ 8 e 9).
 2. **Fatos denunciados:** Estado; relato dos fatos, completo e em ordem cronológica, com lugar, data e circunstâncias; autoridades tidas por responsáveis; direitos violados.
 3. **Recursos judiciais:** ações tentadas; opções de exceção ao esgotamento, com campo de motivos; investigação judicial (se houve, quando começou, quando terminou, com que resultado); data da notificação da última decisão.
 4. **Provas:** anexos, cada um com arquivo, descrição e data; testemunhas, com pedido de sigilo quando houver.
@@ -37,7 +37,7 @@ Um parágrafo por artigo da Convenção, com os fatos que o tocam (remissão aos
 - dever de motivar e alcance das garantias em decisões que afetam direitos: Caso Yatama contra Nicarágua, Série C n.º 127, §§ 152 e 153; Caso Apitz Barbera e outros contra Venezuela, Série C n.º 182, §§ 77 e 78 (o § 90 diz que a resposta não precisa ser detalhada a todo argumento, e o Estado o citará);
 - igualdade: Apitz Barbera, § 209 (art. 24 para proteção desigual pela lei interna; art. 1.1 com o direito substantivo para discriminação em direito da Convenção);
 - recurso efetivo e cumprimento de decisão: Caso Castañeda Gutman contra México, Série C n.º 184, § 100; Caso Acevedo Buendía e outros contra Peru, Série C n.º 198, §§ 69 a 72;
-- direitos políticos ligados às garantias do processo: Yatama, § 229; restrição só por juiz competente em processo penal: Caso Petro Urrego contra Colômbia, Série C n.º 406, § 96;
+- direitos políticos ligados às garantias do processo: Yatama, § 229; destituição ou inabilitação de agente eleito, como sanção, só por condenação de juiz competente em processo penal: Caso Petro Urrego contra Colômbia, Série C n.º 406, § 96, reafirmado na resolução de supervisão de cumprimento de 25/11/2021, § 20; o alcance do parágrafo é essa hipótese, e não toda restrição de direito político;
 - prova por indícios e presunções: Velásquez Rodríguez, § 130;
 - sentido de "leis" no art. 30 da Convenção: Opinião Consultiva OC-6/86.
 
@@ -45,13 +45,13 @@ Um parágrafo por artigo da Convenção, com os fatos que o tocam (remissão aos
 
 O campo das ações tentadas conta cada via na ordem em que correu, com número do processo, órgão, decisão e data. O campo de motivos explica as opções marcadas ou, quando nenhuma se marca, diz que os recursos foram esgotados e remete ao campo anterior. O campo da investigação informa também as vias não judiciais usadas (inquérito, boletim de ocorrência, representação a órgão de controle) e o resultado de cada uma. O campo da data traz a notificação da última decisão e a conta do prazo.
 
-## 7. O dano prova-se por espécie, e só se pede o que tem prova
+## 7. O dano prova-se por espécie: existência, nexo e valor
 
-Dano material (o que se gastou e o que se deixou de ganhar), dano imaterial e custas, cada um com documento. A perda de opções de vida impostas de forma arbitrária alega-se como dano ao projeto de vida, que a Corte distingue do dano emergente e do lucro cessante e reconhece quando a perda é provável, e não só possível (Caso Loayza Tamayo contra Peru, reparações, Série C n.º 42, §§ 147 a 153). Valor pequeno ou sem documento não se pede: enfraquece o conjunto.
+Dano material (o que se gastou e o que se deixou de ganhar), dano imaterial e custas. Para cada um, distinguem-se três provas: a de que o dano existe, a do nexo com o ato do Estado e a do valor. A existência e o nexo podem provar-se por documento ou por indícios consistentes; o valor vem com documento ou com o critério que o sustenta; o que não tem nem um nem outro não se inventa: anota-se a lacuna. A perda de opções de vida impostas de forma arbitrária alega-se como dano ao projeto de vida, que a Corte distingue do dano emergente e do lucro cessante e reconhece quando a perda é provável, e não só possível (Caso Loayza Tamayo contra Peru, reparações, Série C n.º 42, §§ 147 a 153). Deixar de pedir valor pequeno ou sem documento é escolha de estratégia, que a vítima toma sabendo que ele pode enfraquecer o conjunto, e não requisito do art. 28.
 
 ## 8. Os pedidos vão em ordem, cada um só com a providência
 
-A ordem é: declaração das violações, artigo por artigo; garantias de não repetição, que são o pedido coletivo; reparação à vítima; medidas de satisfação (retificação de registro público, publicação). Cada pedido diz a providência em termos que se podem cumprir e, entre parênteses, a base. Explicação e fundamento ficam nos campos dos fatos e dos direitos. Não se pede norma nova quando a lei interna já garante o direito: pede-se o cumprimento dela. A fase na Comissão prepara o envio à Corte, que é quem condena; os pedidos já se escrevem na forma das reparações que a Corte ordena (Convenção, art. 63.1). Audiência e depoimento são instrumentos da fase de mérito e pedem-se para ela.
+A ordem é: declaração das violações, artigo por artigo; garantias de não repetição, que são o pedido coletivo; reparação à vítima; medidas de satisfação (retificação de registro público, publicação). Cada pedido diz a providência em termos que se podem cumprir e, entre parênteses, a base. Explicação e fundamento ficam nos campos dos fatos e dos direitos. Não se pede norma nova quando a lei interna já garante o direito: pede-se o cumprimento dela. A fase na Comissão prepara o envio à Corte, que é quem condena; os pedidos já se escrevem na forma das reparações que a Corte ordena (Convenção, art. 63.1). A audiência pode tratar de admissibilidade, de solução amistosa, da verificação dos fatos, do mérito ou do cumprimento de recomendações (Regulamento, art. 64.1); pede-se por escrito, pelo menos cinqüenta dias antes do período de sessões, com o objeto e os participantes (art. 64.2); nela se produz a prova testemunhal (art. 65).
 
 ## 9. O quadro do caso confere que nada ficou solto
 
@@ -59,16 +59,16 @@ A ordem é: declaração das violações, artigo por artigo; garantias de não r
 
 | Coluna | Conteúdo |
 |---|---|
-| `paragrafo` | número do parágrafo do relato (`2.2.5`) |
+| `paragrafo` | número do parágrafo do relato (`2.2.5`); nunca o de um pedido |
 | `anexos` | anexos que provam o fato, separados por ponto-e-vírgula (`3; 15-B`) |
 | `artigos` | artigos da Convenção que o fato toca (`8.1; 25`) |
-| `via` | processo interno que esgotou o ato, com a data da notificação final; ou `contexto`, para fato sem pedido próprio |
+| `via` | uma de quatro formas: o processo interno que esgotou a via, com a data da notificação da decisão final (`Processo n.º X, 10/03/2025`); a exceção ao esgotamento, com a alínea e os fatos que a sustentam (`31.2.c: investigação parada na fase preliminar desde 2004`); `contexto`, para fato sem pedido próprio; ou `pendente`, que a conferência de envio reprova |
 | `objecao` | a objeção prevista do Estado, em uma frase |
-| `resposta` | parágrafo da petição que a responde |
+| `resposta` | parágrafo da petição que a responde, nos fatos ou nos direitos, e não em um pedido |
 | `pedidos` | parágrafos dos pedidos que decorrem do fato |
 
-`scripts/conferir_peticao.py` cruza o quadro com a petição. O rol de anexos, no campo dos anexos, tem uma linha por anexo, na forma `Anexo 3. Descrição, com a data do documento`; no texto, o anexo cita-se como `Anexo 3`. O anexo que se desdobra leva letra (`Anexo 3-A`).
+Cada parágrafo do relato que narra fato denunciado tem a sua linha; o parágrafo que só apresenta ou resume, sem fato novo, não precisa dela, embora a conferência o aponte para releitura. `scripts/conferir_peticao.py` cruza o quadro com a petição. O rol de anexos, no campo dos anexos, tem uma linha por anexo, na forma `Anexo 3. Descrição, com a data do documento`; no texto, o anexo cita-se como `Anexo 3`. O anexo que se desdobra leva letra (`Anexo 3-A`).
 
 ## 10. O arquivo final é conferido aberto, página por página
 
-A fonte gera o arquivo que a vítima e o advogado lêem. Depois de gerado, o arquivo é aberto e olhado inteiro: títulos, numeração, caixas de orientação e rol de anexos. Cada versão entregue recebe número próprio, e a anterior não é sobrescrita.
+A fonte gera o arquivo que a vítima e o advogado lêem. Depois de gerado, o arquivo é aberto e olhado inteiro: títulos, numeração, caixas de orientação e rol de anexos. Cada versão entregue recebe número próprio, e a anterior não é sobrescrita. O texto que vai ao Portal é outro arquivo, a cópia limpa, sem as linhas de orientação (`conferir_peticao.py --limpa`); a conferência de envio corre sobre os bytes dessa cópia.

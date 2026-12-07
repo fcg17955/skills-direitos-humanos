@@ -21,9 +21,25 @@ python scripts/indice_anexos.py pasta_dos_anexos peticao.md
 python scripts/renumerar.py peticao.md quadro.tsv --gravar
 ```
 
-O primeiro grava a cópia que vai ao Portal, sem as linhas de orientação ao advogado, e confere essa cópia: anexo citado sem estar no rol, parágrafo do relato sem linha no quadro, via sem a decisão final ou sem a exceção e os fatos que a sustentam, pedido e artigo sem fato no quadro, objeção sem resposta, sigla usada antes de definida, campo repetido ou acima do limite medido no Portal e pendência aberta; a última linha diz se a conferência foi parcial. O segundo gera o índice dos anexos, compara a pasta com o rol e devolve a pendente o anexo cujo arquivo mudou. O terceiro renumera os parágrafos de cada campo e corrige as remissões, sem tocar em citação entre aspas, e não grava nada se alguma remissão estiver sem destino. O teste de regressão dos três roda com `python tests/teste_regressao.py`.
+O primeiro grava a cópia que vai ao Portal, sem as linhas de orientação ao advogado, e confere essa cópia: anexo citado sem estar no rol, parágrafo do relato sem linha no quadro, via sem a decisão final ou sem a exceção e os fatos que a sustentam, pedido e artigo sem fato no quadro, objeção sem resposta, sigla usada antes de definida, campo repetido ou acima do limite medido no Portal e pendência aberta; a última linha diz se a conferência foi parcial. O segundo gera o índice dos anexos, compara a pasta com o rol e devolve a pendente o anexo cujo arquivo mudou. O terceiro renumera os parágrafos de cada campo e corrige as remissões, sem tocar em citação entre aspas, e não grava nada se alguma remissão estiver sem destino.
 
 A skill não serve à comunicação ao Comitê de Direitos Humanos da Organização das Nações Unidas, que tem regras próprias.
+
+## Sigilo dos autos
+
+Os três programas rodam só no computador de quem os usa: lêem e gravam arquivos da pasta indicada na linha de comando, não se conectam à internet e não enviam a ninguém o texto da petição, o quadro do caso nem os anexos. O que o assistente de inteligência artificial faz com os autos que recebe depende do serviço contratado e da configuração da conta, e não desta skill; quem trabalha com processo sob Segredo de Justiça confere essas condições antes de entregar os autos ao assistente.
+
+## Ensaio dos programas
+
+O ensaio `tests/teste_regressao.py` roda os três programas sobre um caso fictício, em trinta e cinco conferências: a petição coerente, que passa, e os defeitos que cada programa acusa. O autor roda o ensaio a cada alteração dos programas, e quem os instala pode repeti-lo:
+
+```
+python tests/teste_regressao.py peticao-cidh-cordioli/scripts
+```
+
+## Versões
+
+O arquivo `CHANGELOG.md` registra, por versão, a data, o que mudou na skill e nos programas e a data em que as fontes foram relidas.
 
 ## Como instalar
 
@@ -49,6 +65,10 @@ Os artigos do Regulamento da CIDH citados na skill são os da reforma de 2013, e
 ## Elaboração
 
 A skill foi redigida com o Claude, assistente de inteligência artificial da Anthropic, no aplicativo Claude; os registros de trabalho mostram os modelos Claude Opus 5.5 e Claude Fable 5.2. O método foi tirado da preparação de uma petição real à CIDH, e os fatos desse caso não constam da skill. O autor dirigiu, revisou e aprovou cada regra, e responde pelo conteúdo. A versão 1.1 incorpora uma revisão adversarial feita com o ChatGPT, da OpenAI (modelo Astra), cujos apontamentos foram conferidos um a um na fonte primária antes de aplicados.
+
+## Colaboradores
+
+Relatos de erro e propostas de alteração são bem-vindos, nas condições do arquivo `CONTRIBUTING.md`. Cada proposta aceita será creditada aqui, abaixo do autor, com o nome de quem a escreveu. Ainda não há colaboradores.
 
 ## Sobre o autor
 

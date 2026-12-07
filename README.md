@@ -65,6 +65,10 @@ Os artigos do Regulamento da CIDH foram lidos em 07/12/2026 em https://www.oas.o
 
 A skill foi redigida com o Claude, assistente de inteligência artificial da Anthropic, no aplicativo Claude; os registros de trabalho mostram os modelos Claude Opus 5.5 e Claude Fable 5.2. O método foi tirado da preparação de uma petição real à CIDH, e os fatos desse caso não constam da skill. O autor dirigiu, revisou e aprovou cada regra, e responde pelo conteúdo. Nenhuma outra ferramenta de inteligência artificial foi usada na redação.
 
+## Colaboradores
+
+Relatos de erro e propostas de alteração são bem-vindos, nas condições do arquivo `CONTRIBUTING.md`. Cada proposta aceita será creditada aqui, abaixo do autor, com o nome de quem a escreveu. Ainda não há colaboradores.
+
 ## Sobre o autor
 
 Fernando Cordioli Garcia é bacharel em Direito pela Universidade do Planalto Catarinense (2003), especialista em Direito Material e Processual Civil e em Direito e Gestão Judiciária para Magistrados. Foi advogado, inscrito na OAB/SC sob o n.º 19.604, de 2004 a 2007, e Juiz de Direito do Tribunal de Justiça de Santa Catarina de 2007 a 2016. Pesquisa Direitos Humanos e a Lei Orgânica da Magistratura Nacional. É autor também das skills de recurso extraordinário e de agravo em recurso extraordinário ao Supremo Tribunal Federal, publicadas em https://github.com/fcg17955/skills-recursos-stf.

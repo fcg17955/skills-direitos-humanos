@@ -6,6 +6,8 @@ Cada versão diz a data, o que mudou e a data em que as fontes foram relidas. O 
 
 A skill e os três programas foram reescritos nos pontos atingidos por uma revisão adversarial independente, cujos apontamentos foram conferidos um a um na fonte. Na skill, a exceção ao esgotamento dos recursos internos e o prazo razoável ganharam caminho próprio, da fase B ao quadro do caso; o recurso extraordinário e a ação de reparação só contam como via esgotada quando podiam remediar a violação; entraram a petição apresentada por terceiro, a triagem de urgência das medidas cautelares, a exceção de duplicação do art. 33.2.b do Regulamento, a distinção entre documento juntado e fato provado, a proteção da testemunha sob risco e ajustes de procedimento. Nos programas, o conferidor recusa opção desconhecida, exige o quadro e o limite medido no modo de envio, mede a cobertura do relato e grava a cópia limpa; o índice dos anexos devolve a pendente o anexo cujo arquivo mudou; o renumerador não grava nada se houver remissão sem destino. O ensaio `tests/teste_regressao.py` foi refeito, com trinta e cinco conferências. Os artigos do Regulamento, o Digesto de decisões sobre admissibilidade e os parágrafos dos precedentes citados foram relidos em 07/12/2026.
 
+No mesmo dia, o repositório recebeu o arquivo CITATION.cff, com os dados para citar as skills, que o GitHub mostra no botão "Cite this repository", e a versão foi marcada como publicação (release) no GitHub.
+
 ## Versão 1.0.1, de 07/12/2026
 
 O SKILL.md passou a citar a skill de agravo em recurso extraordinário pelo nome novo, `agravo-re-stf-cordioli`. O método não mudou.

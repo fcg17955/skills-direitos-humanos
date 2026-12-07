@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Se usar ou adaptar este material, cite-o com os dados abaixo."
+type: software
+title: "Skills de Direitos Humanos: petição individual à Comissão Interamericana de Direitos Humanos"
+version: 1.1.0
+date-released: 2026-12-07
+license: CC-BY-4.0
+repository-code: "https://github.com/fcg17955/skills-direitos-humanos"
+authors:
+  - family-names: "Cordioli Garcia"
+    given-names: "Fernando"
+    orcid: "https://orcid.org/0009-0005-8207-3581"

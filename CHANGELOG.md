@@ -6,6 +6,8 @@ Cada versão diz a data, o que mudou e a data em que as fontes foram relidas. O 
 
 O SKILL.md passou a citar a skill de agravo em recurso extraordinário pelo nome novo, `agravo-re-stf-cordioli`. O método não mudou.
 
+No mesmo dia, o repositório passou a aceitar relatos de erro e propostas de alteração, nas condições do `CONTRIBUTING.md`, e o README ganhou a seção "Colaboradores".
+
 ## Versão 1.0.0, de 07/12/2026
 
 Primeira publicação da skill `peticao-cidh-cordioli`, com os programas `conferir_peticao.py`, `indice_anexos.py` e `renumerar.py`. Os artigos do Regulamento da Comissão Interamericana de Direitos Humanos foram lidos em 07/12/2026, e os parágrafos das sentenças da Corte Interamericana de Direitos Humanos, conferidos em 03/12/2026.

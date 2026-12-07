@@ -5,7 +5,7 @@ license: CC-BY-4.0
 compatibility: Python 3 para os programas da pasta scripts; PyMuPDF, opcional, para contar as páginas dos anexos.
 metadata:
   author: Fernando Cordioli Garcia
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Petição individual à Comissão Interamericana de Direitos Humanos: método
@@ -49,7 +49,7 @@ Lê-se o arquivo da fase antes de trabalhar nela. A fase C não começa enquanto
 
 ## 4. O que esta skill não rege
 
-Ela não ensina a extrair texto de autos, a transcrever gravação, a acompanhar diário oficial nem a rever a língua do texto. Quem dispõe de skill ou ferramenta própria para essas tarefas usa-a; quem não dispõe segue as regras mínimas que cada arquivo de fase traz. Os recursos internos ao tribunal constitucional, que costumam ser a última via antes da petição, têm método próprio nas skills `recurso-extraordinario-stf-cordioli` e `agravo-re-stf-br`, do mesmo autor.
+Ela não ensina a extrair texto de autos, a transcrever gravação, a acompanhar diário oficial nem a rever a língua do texto. Quem dispõe de skill ou ferramenta própria para essas tarefas usa-a; quem não dispõe segue as regras mínimas que cada arquivo de fase traz. Os recursos internos ao tribunal constitucional, que costumam ser a última via antes da petição, têm método próprio nas skills `recurso-extraordinario-stf-cordioli` e `agravo-re-stf-cordioli`, do mesmo autor.
 
 ## 5. Programas
 

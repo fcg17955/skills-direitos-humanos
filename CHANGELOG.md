@@ -8,6 +8,8 @@ A skill e os três programas foram reescritos nos pontos atingidos por uma revis
 
 No mesmo dia, o repositório recebeu o arquivo CITATION.cff, com os dados para citar as skills, que o GitHub mostra no botão "Cite this repository", e a versão foi marcada como publicação (release) no GitHub.
 
+Ainda no mesmo dia, a publicação da versão recebeu o arquivo `.zip` da skill, pronto para o envio ao aplicativo do Claude. O README passou a explicar a instalação no Codex e o que a documentação da OpenAI diz sobre o ChatGPT.
+
 ## Versão 1.0.1, de 07/12/2026
 
 O SKILL.md passou a citar a skill de agravo em recurso extraordinário pelo nome novo, `agravo-re-stf-cordioli`. O método não mudou.

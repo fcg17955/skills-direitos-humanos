@@ -52,9 +52,11 @@ No Claude Code, registra-se este repositório como catálogo de pacotes (*market
 
 Sem o catálogo, basta copiar a pasta `peticao-cidh-cordioli` para `~/.claude/skills/`.
 
-No aplicativo do Claude (claude.ai e aplicativo de computador), compacta-se a pasta em arquivo `.zip`, com o `SKILL.md` dentro da pasta, e envia-se o arquivo pela página de envio da conta, https://claude.ai/plugins/new/upload; a execução de código precisa estar ligada na conta. O passo a passo oficial está em https://support.claude.com/en/articles/12512180-using-skills-in-claude.
+No aplicativo do Claude (claude.ai e aplicativo de computador), baixa-se, na página da versão mais recente, https://github.com/fcg17955/skills-direitos-humanos/releases/latest, o arquivo `peticao-cidh-cordioli.zip`, já montado com a pasta e o `SKILL.md` dentro dela; depois, envia-se o arquivo pela página de envio da conta, https://claude.ai/plugins/new/upload; a execução de código precisa estar ligada na conta. O arquivo "Source code (zip)" da mesma página traz o repositório inteiro e não serve para esse envio. O passo a passo oficial está em https://support.claude.com/en/articles/12512180-using-skills-in-claude.
 
 Pela API do Claude, envia-se a pasta pelo serviço `/v1/skills`, e a requisição lista a skill em `container.skills`, com a ferramenta de execução de código ligada, conforme https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview.
+
+No Codex, da OpenAI, copia-se a pasta `peticao-cidh-cordioli` para `$HOME/.agents/skills`, que vale para todos os projetos do usuário, ou para a pasta `.agents/skills` do projeto, conforme https://learn.chatgpt.com/docs/build-skills, página lida em 07/12/2026. A mesma página informa que as skills avulsas funcionam também no aplicativo de computador do ChatGPT, mas não descreve como enviar a ele uma pasta ou um arquivo `.zip`, nem diz quais planos têm o recurso; quem usa o ChatGPT confere essas condições na página antes de instalar.
 
 Em outro assistente compatível com o formato Agent Skills, copia-se a pasta para o diretório de skills que o assistente indicar.
 
